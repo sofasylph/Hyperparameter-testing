@@ -1,0 +1,7 @@
+dataset,n_samples,n_features,n_classes,imbalance_ratio
+Zoo,101,16,7,10.25
+Mushroom,8124,22,2,1.0745658835546477
+AirQuality,7393,6,2,1.006786102062975
+Students,145,31,8,4.375
+Banknote,1372,4,2,1.2491803278688525
+Glass,214,9,6,8.444444444444445
