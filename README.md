@@ -4,7 +4,7 @@ A comprehensive study analyzing how machine learning model performance varies ac
 
 ## Overview
 
-This project evaluates hyperparameter sensitivity for 6 machine learning models across 5 datasets:
+This project evaluates hyperparameter sensitivity for 6 machine learning models across 6 datasets:
 
 **Models:**
 - Logistic Regression (LR) - C parameter
@@ -185,5 +185,6 @@ For LR, SVM, MLP, and XGB (log-scale hyperparameters):
 
 **Issue: Glass dataset causes XGBoost error**
 - Solution: Notebook automatically handles Glass class remapping (1-7 → 0-6)
+
 
 
